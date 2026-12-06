@@ -1,0 +1,17 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jazmín\Downloads\INSTRU 5\Lab5_G05.net
+Start Time: Sat Dec  5 22:26:43 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 2
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 22.780 seconds.
+Total iterations: 672439
+
+Files loaded:
+C:\Users\Jazmín\Downloads\INSTRU 5\Lab5_G05.net
+C:\Users\Jazmín\AppData\Local\LTspice\lib\sub\UniversalOpAmp2.lib
+
